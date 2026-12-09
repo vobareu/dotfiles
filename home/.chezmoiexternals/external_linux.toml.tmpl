@@ -59,7 +59,7 @@
     path = "woodpecker-cli"
 
 [".local/bin/dnscontrol"]
-    type = "archive
+    type = "archive-file"
     url = "https://github.com/DNSControl/dnscontrol/releases/download/v{{ .versions.dnscontrol }}/dnscontrol_{{ .versions.dnscontrol }}_linux_{{ eq .chezmoi.arch "amd64" | ternary "amd64" "arm64"}}.tar.gz"
     path = "dnscontrol" 
 {{- end }}
