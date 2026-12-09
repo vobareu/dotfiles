@@ -4,7 +4,7 @@
 {{- $hosttype := promptChoiceOnce . "hosttype" "What type of host are you on" $hosttypeChoices -}}
 {{- $email := promptStringOnce . "user.email" "What is your email address" -}}
 {{- $gitEmail := promptStringOnce . "user.gitEmail" "What is your Git email address" -}}
-{{- $gitName := promptStringOnce . "user.gitName" "What is your Git commit name" -}}
+{{- $gitName := promptStringOnce . "user.name" "What is your Git commit name" -}}
 {{- $signingKey := promptStringOnce . "user.signingKey" "What is your Git signing key" -}}
 {{- $username := promptStringOnce . "user.username" "What is your OS username" -}}
 {{- $chassisType := "desktop" }}
