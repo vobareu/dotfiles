@@ -6,6 +6,7 @@
 {{- $gitEmail := promptStringOnce . "user.gitEmail" "What is your Git email address" -}}
 {{- $gitName := promptStringOnce . "user.gitName" "What is your Git commit name" -}}
 {{- $signingKey := promptStringOnce . "user.signingKey" "What is your Git signing key" -}}
+{{- $username := promptStringOnce . "user.username" "What is your OS username" -}}
 {{- $chassisType := "desktop" }}
 {{- if eq .chezmoi.os "linux" }}
 {{-   $chassisType = (output "hostnamectl" "--json=short" | mustFromJson).Chassis }}
@@ -23,7 +24,12 @@
     email = {{ $email | quote }}
     gitEmail = {{ $gitEmail | quote }}
     signingKey = {{ $signingKey | quote }}
+<<<<<<< Updated upstream
     name = {{ $gitName | quote }}
+=======
+    name = "Cas Eliëns"
+	username = {{ $username | quote }}
+>>>>>>> Stashed changes
 
 [data.system]
     chassisType = {{- $chassisType | quote }}

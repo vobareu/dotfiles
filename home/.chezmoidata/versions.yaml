@@ -5,3 +5,4 @@ versions:
   lazygit: 0.66.2         # renovate: datasource=github-releases depName=jesseduffield/lazygit
   hugo: 0.169.0           # renovate: datasource=github-releases depName=gohugoio/hugo
   woodpecker: 3.20.0   # renovate: datasource=github-releases depName=woodpecker-ci/woodpecker
+  dnscontrol: 5.12.0     # renovate: datasrouce=github-releases depName=DNSControl/dnscontrol
