@@ -29,7 +29,7 @@
 [".local/bin/eza"]
     type = "archive-file"
     url = "https://github.com/eza-community/eza/releases/download/{{ .versions.eza }}/eza_{{ eq .chezmoi.arch "amd64" | ternary "x86_64" "aarch64" }}-unknown-linux-gnu.tar.gz"
-    stripComponents = 1
+    stripComponents = 2
     path = "eza"
 
 [".local/bin/starship"]

@@ -105,8 +105,6 @@ source $ZSH/oh-my-zsh.sh
 zstyle ':completion:*' menu select
 
 # Variables
-export PATH=$HOME/.local/share/JetBrains/Toolbox/scripts:$PATH
-
 source ~/.zsh/aliases.sh
 source ~/.zsh/includes.sh
 source ~/.zsh/path.sh
