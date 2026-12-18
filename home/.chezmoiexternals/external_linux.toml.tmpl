@@ -29,7 +29,7 @@
 [".local/bin/eza"]
     type = "archive-file"
     url = "https://github.com/eza-community/eza/releases/download/{{ .versions.eza }}/eza_{{ eq .chezmoi.arch "amd64" | ternary "x86_64" "aarch64" }}-unknown-linux-gnu.tar.gz"
-    stripComponents = 2
+    stripComponents = 0
     path = "eza"
 
 [".local/bin/starship"]
@@ -41,26 +41,31 @@
     type = "file"
     url = "https://github.com/asciinema/asciinema/releases/download/{{ .versions.asciinema}}/asciinema-{{ eq .chezmoi.arch "amd64" | ternary "x86_64" "aarch64" }}-unknown-linux-{{ eq .chezmoi.arch "amd64" | ternary "musl" "gnu"}}"
     executable = true
+    refreshPeriod = "168h"
 
 {{- if eq .hosttype "local" }}
 [".local/bin/lazygit"]
     type = "archive-file"
     url = "https://github.com/jesseduffield/lazygit/releases/download/v{{ .versions.lazygit }}/lazygit_{{ .versions.lazygit }}_linux_{{ eq .chezmoi.arch "amd64" | ternary "x86_64" "arm64"}}.tar.gz"
     path = "lazygit"
+    refreshPeriod = "168h"
 
 [".local/bin/hugo"]
     type = "archive-file"
     url = "https://github.com/gohugoio/hugo/releases/download/v{{ .versions.hugo }}/hugo_extended_{{ .versions.hugo }}_linux-{{ eq .chezmoi.arch "amd64" | ternary "amd64" "arm64"}}.tar.gz"
     path = "hugo"
+    refreshPeriod = "168h"
 
 [".local/bin/woodpecker"]
     type = "archive-file"
     url = "https://github.com/woodpecker-ci/woodpecker/releases/download/v{{ .versions.woodpecker }}/woodpecker-cli_linux_{{ eq .chezmoi.arch "amd64" | ternary "amd64" "arm64"}}.tar.gz"
     path = "woodpecker-cli"
+    refreshPeriod = "168h"
 
 [".local/bin/dnscontrol"]
     type = "archive-file"
     url = "https://github.com/DNSControl/dnscontrol/releases/download/v{{ .versions.dnscontrol }}/dnscontrol_{{ .versions.dnscontrol }}_linux_{{ eq .chezmoi.arch "amd64" | ternary "amd64" "arm64"}}.tar.gz"
     path = "dnscontrol" 
+    refreshPeriod = "168h"
 {{- end }}
 {{- end }}
